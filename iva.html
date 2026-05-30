@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora IVA</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<div class="tool">
+
+<h1>Calculadora IVA</h1>
+
+<input type="number" id="precio" placeholder="Precio">
+
+<button onclick="iva()">Añadir IVA 21%</button>
+
+<div class="result" id="resultado"></div>
+
+</div>
+
+<script>
+
+function iva(){
+
+let precio = Number(document.getElementById("precio").value);
+
+document.getElementById("resultado").innerHTML =
+(precio*1.21).toFixed(2)+" €";
+
+}
+
+</script>
+
+</body>
+</html>
